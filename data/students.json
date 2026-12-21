@@ -1,0 +1,38 @@
+[
+  {
+    "id": "A101",
+    "name": "Ravi Kumar",
+    "college_id": "A",
+    "attendance_percent": 72,
+    "fee_due_rs": 0,
+    "fee_due_date": null,
+    "hostel_resident": true
+  },
+  {
+    "id": "A102",
+    "name": "Anjali Rao",
+    "college_id": "A",
+    "attendance_percent": 88,
+    "fee_due_rs": 45000,
+    "fee_due_date": "2026-01-10",
+    "hostel_resident": false
+  },
+  {
+    "id": "B201",
+    "name": "Sneha Reddy",
+    "college_id": "B",
+    "attendance_percent": 72,
+    "fee_due_rs": 30000,
+    "fee_due_date": "2026-01-20",
+    "hostel_resident": true
+  },
+  {
+    "id": "B202",
+    "name": "Karthik Naidu",
+    "college_id": "B",
+    "attendance_percent": 64,
+    "fee_due_rs": 0,
+    "fee_due_date": null,
+    "hostel_resident": false
+  }
+]
